@@ -24,7 +24,7 @@ Production apps I've worked on serve up to **200K+ users** and **50K+ daily requ
 | Project | What it shows |
 |---|---|
 | [Mini-Payment-Processing-System]  | Payments, idempotency, webhooks |
-| [Billing-engine] | payment ,idempotency ,webhooks ,ERP |
+| [Billing-engine](https://github.com/MohamedAmmar94/billing-engine) | payment ,idempotency ,webhooks ,ERP |
 | [Microservices] | Event-driven design with Kafka/RabbitMQ |
 | [Portfolio](https://mohamedammar94.github.io/portfolio/) | Case studies of production work |
 
