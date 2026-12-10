@@ -23,7 +23,7 @@ Production apps I've worked on serve up to **200K+ users** and **50K+ daily requ
 ## 📌 Featured Projects
 | Project | What it shows |
 |---|---|
-| [Mini-Payment-Processing-System]  | Payments, idempotency, webhooks |
+| [Moov](https://github.com/MohamedAmmar94/moov-project.git)  | Subscriptions ,Payments ,AI Integrations ,Admin & Content Management ,Background Processing & Notifications|
 | [Billing-engine](https://github.com/MohamedAmmar94/billing-engine) | payment ,idempotency ,webhooks ,ERP |
 | [Microservices] | Event-driven design with Kafka/RabbitMQ |
 | [Portfolio](https://mohamedammar94.github.io/portfolio/) | Case studies of production work |
